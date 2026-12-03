@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="投资工作台面板示意">
+  <rect width="640" height="300" fill="#F5F6F8"/>
+  <rect x="18" y="18" width="604" height="264" rx="12" fill="#FFFFFF" stroke="#E4E8EE"/>
+  <rect x="18" y="18" width="92" height="264" rx="12" fill="#FBFCFD"/>
+  <rect x="36" y="38" width="56" height="28" rx="8" fill="#EEF2FF"/>
+  <path d="M48 58l8-9 7 5 11-13" fill="none" stroke="#2B5AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="36" y="84" width="56" height="24" rx="6" fill="#EEF2FF"/>
+  <rect x="49" y="92" width="12" height="8" rx="2" fill="#2B5AED"/>
+  <rect x="65" y="92" width="12" height="8" rx="2" fill="#2B5AED" opacity=".45"/>
+  <rect x="36" y="120" width="56" height="24" rx="6" fill="#F4F6F9"/>
+  <path d="M49 136l5-6 4 3 8-9" fill="none" stroke="#86909C" stroke-width="1.7" stroke-linecap="round"/>
+  <rect x="36" y="156" width="56" height="24" rx="6" fill="#F4F6F9"/>
+  <rect x="50" y="164" width="12" height="8" rx="2" fill="#E4393C" opacity=".8"/>
+  <rect x="65" y="162" width="8" height="12" rx="2" fill="#1BA035" opacity=".8"/>
+  <rect x="126" y="34" width="312" height="72" rx="9" fill="#FFFFFF" stroke="#EAECEF"/>
+  <rect x="126" y="34" width="3" height="72" rx="2" fill="#E4393C"/>
+  <rect x="142" y="48" width="88" height="7" rx="3" fill="#4E5969"/>
+  <rect x="142" y="63" width="120" height="15" rx="4" fill="#E4393C" opacity=".85"/>
+  <rect x="142" y="88" width="70" height="6" rx="3" fill="#C9CFD8"/>
+  <path d="M246 94c12-10 18 4 27-2s13-16 22-12 14 18 25 12 18-8 26-2 13 6 20 2 14-6 20 1" fill="none" stroke="#E4393C" stroke-width="2" stroke-linecap="round"/>
+  <rect x="448" y="34" width="150" height="72" rx="9" fill="#FFFFFF" stroke="#EAECEF"/>
+  <rect x="464" y="48" width="52" height="7" rx="3" fill="#4E5969"/>
+  <rect x="464" y="63" width="90" height="15" rx="4" fill="#1BA035" opacity=".85"/>
+  <rect x="464" y="88" width="64" height="6" rx="3" fill="#C9CFD8"/>
+  <path d="M546 94c10-6 15 10 24 2s13-18 22-10 13 8 22 2 12-8 18-2" fill="none" stroke="#1BA035" stroke-width="2" stroke-linecap="round"/>
+  <rect x="126" y="120" width="472" height="54" rx="9" fill="#F2F5FF" stroke="#DCE4FF"/>
+  <path d="M140 147l8-8 7 5 12-12" fill="none" stroke="#2B5AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="176" y="136" width="300" height="7" rx="3" fill="#6B7DC0"/>
+  <rect x="176" y="150" width="210" height="6" rx="3" fill="#B7C2E8"/>
+  <rect x="126" y="188" width="210" height="76" rx="9" fill="#FFFFFF" stroke="#EAECEF"/>
+  <rect x="142" y="202" width="70" height="6" rx="3" fill="#86909C"/>
+  <rect x="142" y="216" width="178" height="8" rx="4" fill="#F0F2F5"/>
+  <rect x="142" y="216" width="130" height="8" rx="4" fill="#E4393C"/>
+  <rect x="142" y="232" width="178" height="8" rx="4" fill="#F0F2F5"/>
+  <rect x="142" y="232" width="46" height="8" rx="4" fill="#1BA035"/>
+  <rect x="388" y="188" width="210" height="76" rx="9" fill="#FFFFFF" stroke="#EAECEF"/>
+  <rect x="404" y="202" width="82" height="6" rx="3" fill="#86909C"/>
+  <rect x="404" y="216" width="60" height="14" rx="3" fill="#4E5969"/>
+  <rect x="478" y="216" width="44" height="14" rx="3" fill="#4E5969"/>
+  <rect x="404" y="240" width="60" height="14" rx="3" fill="#E4393C" opacity=".12"/>
+  <rect x="478" y="240" width="44" height="14" rx="3" fill="#1BA035" opacity=".12"/>
+</svg>

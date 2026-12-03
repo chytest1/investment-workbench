@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Investment workbench",
+    "description": "Market overview, watchlist, broker-report tracking, announcement tracking and a value screener in the Harness main column. Report tracking combines A-share broker reports with Hong Kong analyst consensus; announcement tracking categorises exchange filings for the watchlist by dividend, earnings, buyback, shareholder and risk type. The screener covers A-shares and Hong Kong stocks with custom rules, cyclical-sector exclusion and Stock Connect filtering. The stock drawer includes Buffett, Graham, Walter Schloss and GuiGui four-factor checklists. Open it from the \"Investment workbench\" item in the sidebar. Research use only.",
+    "detail": "docs/DETAIL.md"
+  },
+  "title": "Investment workbench"
+}

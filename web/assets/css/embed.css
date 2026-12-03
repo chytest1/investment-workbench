@@ -1,0 +1,193 @@
+/* DSH main-panel embedding: keep the workbench design inside a shadow root. */
+.iw-panel-root {
+  height: 100%;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.55;
+  container-type: inline-size;
+}
+.iw-body { height: 100%; width: 100%; }
+.iw-head { display: none; }
+.iw-embed.app-shell {
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  overflow: hidden;
+}
+.iw-embed .sidebar {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 76px;
+  z-index: 40;
+}
+.iw-embed .brand { height: 62px; padding: 0; justify-content: center; }
+.iw-embed .brand-copy,
+.iw-embed .nav-label,
+.iw-embed .nav-item span,
+.iw-embed .nav-count,
+.iw-embed .sidebar-foot { display: none; }
+.iw-embed .nav { padding: 10px 10px; }
+.iw-embed .nav-item {
+  justify-content: center;
+  height: 44px;
+  padding: 0;
+  margin-bottom: 2px;
+}
+.iw-embed .nav-item.is-active::before { left: -10px; }
+.iw-embed .main-shell {
+  margin-left: 76px;
+  width: calc(100% - 76px);
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.iw-embed .topbar {
+  height: 60px;
+  flex: none;
+  padding: 0 18px;
+  gap: 14px;
+  position: relative;
+  top: 0;
+}
+.iw-embed .topbar-title { min-width: 0; }
+.iw-embed .topbar-title h1 { font-size: 14.5px; }
+.iw-embed .topbar-title p { font-size: 10px; }
+.iw-embed .search { width: min(300px, 30vw); }
+.iw-embed .view-root {
+  flex: 1;
+  min-height: 0;
+  height: auto;
+  max-width: none;
+  margin: 0;
+  padding: 16px 18px 30px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.iw-embed .index-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.iw-embed .overview-grid { grid-template-columns: 1fr; }
+.iw-embed .treemap { height: 300px; }
+.iw-embed .sidebar .nav-item.is-active { background: var(--primary-soft); }
+.iw-embed .wl-table { min-width: 760px; }
+.iw-panel-root .drawer-backdrop,
+.iw-panel-root .drawer,
+.iw-panel-root .modal-backdrop,
+.iw-panel-root .toast-root { position: absolute; }
+.iw-panel-root .drawer { width: min(760px, 100%); }
+.iw-panel-root .drawer-backdrop { inset: 0; }
+.iw-panel-root .drawer-body { padding: 14px 18px 28px; }
+.iw-panel-root .drawer-head { padding: 14px 18px 12px; }
+.iw-panel-root .modal-backdrop { inset: 0; padding: 16px; }
+.iw-panel-root .modal { max-height: 92%; }
+.iw-panel-root .toast-root { right: 14px; bottom: 14px; }
+.iw-panel-root .toast { width: 310px; }
+.iw-embed .chart-wrap { height: 320px; }
+.iw-embed .search-panel { z-index: 80; }
+
+@container (min-width: 1180px) {
+  .iw-embed .index-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .iw-embed .index-card:nth-child(5) { grid-column: auto; }
+}
+
+@container (max-width: 820px) {
+  .iw-embed .index-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .iw-embed .index-card:nth-child(5) { grid-column: span 2; }
+  .iw-embed .topbar-title { display: none; }
+  .iw-embed .search { width: min(300px, 46vw); }
+  .iw-embed .view-root { padding: 12px 12px 24px; }
+  .iw-embed .overview-grid,
+  .iw-embed .senti-layout { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   毛玻璃层（glassmorphism）—— 面板内所有浮层与容器共用
+   ============================================================ */
+.iw-panel-root {
+  background:
+    radial-gradient(1180px 560px at 4% -12%, rgba(43, 90, 237, .16), transparent 60%),
+    radial-gradient(940px 500px at 104% 2%, rgba(228, 57, 60, .11), transparent 58%),
+    radial-gradient(820px 560px at 46% 118%, rgba(27, 160, 53, .10), transparent 62%),
+    #EEF1F6;
+}
+.iw-embed .sidebar {
+  background: rgba(255, 255, 255, .58);
+  -webkit-backdrop-filter: blur(24px) saturate(1.8);
+  backdrop-filter: blur(24px) saturate(1.8);
+  border-right: 1px solid rgba(255, 255, 255, .7);
+  box-shadow: 1px 0 0 rgba(16, 24, 40, .04);
+}
+.iw-embed .topbar {
+  background: rgba(255, 255, 255, .55);
+  -webkit-backdrop-filter: blur(26px) saturate(1.9);
+  backdrop-filter: blur(26px) saturate(1.9);
+  border-bottom: 1px solid rgba(255, 255, 255, .68);
+  box-shadow: 0 1px 0 rgba(16, 24, 40, .05);
+}
+.iw-panel-root .card {
+  background: rgba(255, 255, 255, .70);
+  border-color: rgba(255, 255, 255, .82);
+  -webkit-backdrop-filter: blur(16px) saturate(1.5);
+  backdrop-filter: blur(16px) saturate(1.5);
+  box-shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 18px 40px -32px rgba(16, 24, 40, .6);
+}
+.iw-panel-root .drawer {
+  background: rgba(255, 255, 255, .86);
+  -webkit-backdrop-filter: blur(30px) saturate(1.6);
+  backdrop-filter: blur(30px) saturate(1.6);
+}
+.iw-panel-root .drawer-head {
+  background: rgba(255, 255, 255, .58);
+  -webkit-backdrop-filter: blur(22px) saturate(1.6);
+  backdrop-filter: blur(22px) saturate(1.6);
+}
+.iw-panel-root .modal {
+  background: rgba(255, 255, 255, .90);
+  -webkit-backdrop-filter: blur(30px) saturate(1.6);
+  backdrop-filter: blur(30px) saturate(1.6);
+}
+.iw-panel-root .modal-foot { background: rgba(250, 251, 252, .62); }
+.iw-panel-root .toast {
+  background: rgba(255, 255, 255, .92);
+  -webkit-backdrop-filter: blur(22px) saturate(1.6);
+  backdrop-filter: blur(22px) saturate(1.6);
+}
+.iw-embed .search-panel {
+  background: rgba(255, 255, 255, .92);
+  -webkit-backdrop-filter: blur(24px) saturate(1.6);
+  backdrop-filter: blur(24px) saturate(1.6);
+}
+.iw-panel-root .drawer-backdrop,
+.iw-panel-root .modal-backdrop {
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+.iw-embed .view-sticky {
+  margin: 0 -18px 12px;
+  padding: 10px 18px 9px;
+  background: rgba(240, 243, 247, .80);
+  -webkit-backdrop-filter: blur(22px) saturate(1.7);
+  backdrop-filter: blur(22px) saturate(1.7);
+}
+.iw-embed .view-sticky > .watch-toolbar,
+.iw-embed .view-sticky > .screen-presets { margin-top: 8px; }
+.iw-embed .group-tabs { background: rgba(255, 255, 255, .6); }
+.iw-embed .sc-preset { background: rgba(255, 255, 255, .78); }
+.iw-embed .sc-preset.is-active { background: rgba(238, 242, 255, .92); }
+.iw-embed .report-select { background: rgba(255, 255, 255, .82); }
+.iw-embed .btn { background: rgba(255, 255, 255, .78); }
+.iw-embed .btn-primary { background: var(--primary); }
+.iw-embed .index-card:hover {
+  background: rgba(255, 255, 255, .84);
+  box-shadow: 0 10px 26px -18px rgba(16, 24, 40, .55);
+}
+/* The wrapper is opaque by default (standalone build), which would hide the
+   mesh gradient that the frosted surfaces sample from. */
+.iw-body,
+.iw-embed.app-shell,
+.iw-embed .main-shell,
+.iw-embed .view-root { background: transparent; }
