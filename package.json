@@ -1,7 +1,6 @@
 {
-  "name": "@local/investment-workbench",
-  "version": "1.0.0",
-  "private": true,
+  "name": "@m.yang/investment-workbench",
+  "version": "1.0.3",
   "type": "module",
   "description": "A-share and Hong Kong investment workbench with a customizable value screener for a DeepSeek Harness main panel",
   "exports": {
@@ -15,7 +14,8 @@
     "client.js",
     "cordis.patch.yml",
     "locale/*.json",
-    "docs",
+    "docs/DETAIL.md",
+    "docs/preview.svg",
     "icon.svg",
     "README.md"
   ],

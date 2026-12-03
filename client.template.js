@@ -6,7 +6,7 @@
  * cannot affect the surrounding Chat UI. A Host route supplies market data.
  */
 window.__ModuleLoader__.load({
-  id: '@local/investment-workbench',
+  id: __PKG_NAME__,
   factory(require) {
     const React = require('react')
     const h = React.createElement

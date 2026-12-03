@@ -43,9 +43,13 @@ const jsFiles = [
 const js = jsFiles.map(file => `\n/* ---- ${file} ---- */\n` + read('assets/js/' + file)).join('\n;\n')
 
 const template = readFileSync(join(root, 'client.template.js'), 'utf8')
+// The module id must match the installed package name, so read it instead of
+// hardcoding — the publisher renames @local/* to the registry scope on release.
+const pkgName = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8')).name
 const client = template
+  .replace('__PKG_NAME__', () => JSON.stringify(pkgName))
   .replace('__CSS__', () => JSON.stringify(finalCss))
   .replace('__HTML__', () => JSON.stringify(html))
   .replace('__APP__', () => js)
 writeFileSync(join(root, 'client.js'), client)
-console.log(`client.js written: ${(client.length / 1024).toFixed(0)} KiB (html ${(html.length / 1024).toFixed(0)} KiB, js ${(js.length / 1024).toFixed(0)} KiB)`)
+console.log(`client.js written: ${(client.length / 1024).toFixed(0)} KiB (id ${pkgName}, html ${(html.length / 1024).toFixed(0)} KiB, js ${(js.length / 1024).toFixed(0)} KiB)`)

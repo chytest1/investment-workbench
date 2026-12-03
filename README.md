@@ -1,6 +1,6 @@
 # 投资工作台 · Investment workbench
 
-![投资工作台面板](docs/preview.png)
+![投资工作台面板](https://raw.githubusercontent.com/chytest1/investment-workbench/main/docs/preview.png)
 
 一个 DeepSeek Harness 主栏插件。安装后，左侧栏底部会出现「投资工作台」入口；点击后，整张工作台占据 Harness 的主栏，不再打开独立 HTML 页面，也不占用对话区。
 
@@ -12,21 +12,21 @@
 - 价值筛选：A 股 / 港股按 PE、PB、股息率、ROE、负债率、市值和经营现金流自定义筛选；内置龟龟投资法、巴菲特、格雷厄姆、烟蒂股模板；行业范围可选择排除周期行业，港股可限定为港股通标的，结果可一键加入自选
 - 投资分析：自选股批量技术评分，结合 5 年财报与巴菲特 / 格雷厄姆 / 施洛斯 / 龟龟规则给出价值评分与安全边际；每只股票的抽屉里也有完整财报与检查清单
 
-![自选股投资分析](docs/preview-analysis.png)
+![自选股投资分析](https://raw.githubusercontent.com/chytest1/investment-workbench/main/docs/preview-analysis.png)
 
-![施洛斯体系](docs/preview-value-schloss.png)
+![施洛斯体系](https://raw.githubusercontent.com/chytest1/investment-workbench/main/docs/preview-value-schloss.png)
 
-![龟龟投资法](docs/preview-value-gugui.png)
+![龟龟投资法](https://raw.githubusercontent.com/chytest1/investment-workbench/main/docs/preview-value-gugui.png)
 
-![搜索加入分组](docs/preview-search-group.png)
+![搜索加入分组](https://raw.githubusercontent.com/chytest1/investment-workbench/main/docs/preview-search-group.png)
 
-![指数详情](docs/preview-index-detail.png)
+![指数详情](https://raw.githubusercontent.com/chytest1/investment-workbench/main/docs/preview-index-detail.png)
 
-![研报追踪](docs/preview-reports.png)
+![研报追踪](https://raw.githubusercontent.com/chytest1/investment-workbench/main/docs/preview-reports.png)
 
-![价值筛选](docs/preview-screener.png)
+![价值筛选](https://raw.githubusercontent.com/chytest1/investment-workbench/main/docs/preview-screener.png)
 
-![港股通范围](docs/preview-screener-connect.png)
+![港股通范围](https://raw.githubusercontent.com/chytest1/investment-workbench/main/docs/preview-screener-connect.png)
 
 ## 安装
 
