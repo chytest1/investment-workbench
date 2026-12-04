@@ -1,8 +1,29 @@
 {
   "name": "@m.yang/investment-workbench",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "type": "module",
   "description": "A-share and Hong Kong investment workbench with a customizable value screener for a DeepSeek Harness main panel",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "invest",
+    "stock",
+    "a-share",
+    "hong-kong",
+    "watchlist",
+    "screener",
+    "value-investing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chytest1/investment-workbench.git"
+  },
+  "homepage": "https://github.com/chytest1/investment-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/chytest1/investment-workbench/issues"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
